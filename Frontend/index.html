@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Collection Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📚 My Book Collection</h1>
+        
+        <!-- Add Book Form -->
+        <form id="book-form">
+            <input type="text" id="title" placeholder="Book Title" required>
+            <input type="text" id="author" placeholder="Author" required>
+            <input type="text" id="genre" placeholder="Genre">
+            <input type="number" id="rating" placeholder="Rating (1-5)" min="1" max="5">
+            <button type="submit">Add Book</button>
+        </form>
+
+        <!-- Books List -->
+        <div id="books-container"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
